@@ -72,25 +72,40 @@ export const portfolioData = {
   //   featured: true to show it in its client's card preview (the first 4 featured ones are used)
   posts: [
     // Aimen's Dental Care
-    { id: "aimens-pamphlet", client: "aimens-dental-care", type: "print", title: "Clinic Pamphlet", image: "/assets/portfolio/aimens-pamphlet.jpg", ratio: 0.47, featured: true, tint: ["#dbe8ff", "#eef4ff"] },
+    { id: "patient-feedback", client: "aimens-dental-care", type: "reel cover", title: "Patient Feedback", image: "/assets/portfolio/aimens-patient-feedback.jpg", ratio: 0.563, featured: true, tint: ["#cfe0ff", "#eaf1ff"] },
     { id: "smooth-experience", client: "aimens-dental-care", type: "post", title: "A Smooth, Comfortable Experience", image: "/assets/portfolio/smooth-comfortable-experience.jpg", ratio: 1, featured: true, tint: ["#dbe8ff", "#eef4ff"] },
-    { id: "nervous-first-visit", client: "aimens-dental-care", type: "post", title: "Nervous About Your First Visit?", image: "/assets/portfolio/nervous-first-visit.jpg", ratio: 1, featured: true, tint: ["#dbe8ff", "#eef4ff"] },
+    { id: "nervous-first-visit", client: "aimens-dental-care", type: "post", title: "Nervous About Your First Visit?", image: "/assets/portfolio/nervous-first-visit.jpg", ratio: 1, tint: ["#dbe8ff", "#eef4ff"] },
+    { id: "aimens-pamphlet", client: "aimens-dental-care", type: "print", title: "Clinic Pamphlet", image: "/assets/portfolio/aimens-pamphlet.jpg", ratio: 0.47, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "step1-discussion", client: "aimens-dental-care", type: "post", title: "Step 1: Discussion & Medical History", image: "/assets/portfolio/step1-discussion.jpg", ratio: 1, tint: ["#dbe8ff", "#eef4ff"] },
+    { id: "step2-exam", client: "aimens-dental-care", type: "post", title: "Step 2: A Gentle Examination", image: "/assets/portfolio/aimens-step2-gentle-exam.jpg", ratio: 1.023, tint: ["#dbe8ff", "#eef4ff"] },
+    { id: "step3-plan", client: "aimens-dental-care", type: "post", title: "Step 3: Your Custom Treatment Plan", image: "/assets/portfolio/aimens-step3-treatment-plan.jpg", ratio: 1.006, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "first-visit-easier", client: "aimens-dental-care", type: "post", title: "Your First Visit Made Easy", image: "/assets/portfolio/first-visit-easier.jpg", ratio: 1, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "scaling", client: "aimens-dental-care", type: "post", title: "Professional Dental Scaling", image: "/assets/portfolio/scaling-before-after.jpg", ratio: 0.717, tint: ["#dbe8ff", "#eef4ff"] },
-    { id: "six-signs", client: "aimens-dental-care", type: "post", title: "6 Signs You Need a Checkup", image: "/assets/portfolio/six-signs-checkup.jpg", ratio: 0.8, tint: ["#dbe8ff", "#eef4ff"] },
+    { id: "six-signs", client: "aimens-dental-care", type: "post", title: "6 Signs You Need a Checkup", image: "/assets/portfolio/six-signs-checkup.jpg", ratio: 0.8, featured: true, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "services-list", client: "aimens-dental-care", type: "post", title: "Our Dental Services", image: "/assets/portfolio/dental-services-list.jpg", ratio: 0.801, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "braces", client: "aimens-dental-care", type: "post", title: "Braces: Day 1 to 2 Months", image: "/assets/portfolio/braces-progress.jpg", ratio: 0.8, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "saliva-fact", client: "aimens-dental-care", type: "post", title: "Fact of the Day: Saliva", image: "/assets/portfolio/saliva-fact.jpg", ratio: 1, tint: ["#dbe8ff", "#eef4ff"] },
     { id: "checkup-walkthrough", client: "aimens-dental-care", type: "reel-cover", title: "A Walkthrough of Your Checkup", image: "/assets/portfolio/checkup-walkthrough.jpg", ratio: 0.666, tint: ["#cfe0ff", "#eaf1ff"] },
     { id: "dental-talks", client: "aimens-dental-care", type: "reel-cover", title: "Dental Talks with Dr. Aimen", image: "/assets/portfolio/dental-talks-cover.jpg", ratio: 0.666, featured: true, tint: ["#cfe0ff", "#eaf1ff"] },
+    { id: "healthy-smiles-school", client: "aimens-dental-care", type: "story", title: "Healthy Smiles Start at School", image: "/assets/portfolio/aimens-healthy-smiles-school.jpg", ratio: 0.563, tint: ["#cfe0ff", "#eaf1ff"] },
+    { id: "book-appointment", client: "aimens-dental-care", type: "story", title: "Book Your Appointment Today", image: "/assets/portfolio/aimens-book-appointment.jpg", ratio: 0.563, tint: ["#cfe0ff", "#eaf1ff"] },
+
 
     // Sunways Solar
-    { id: "sunways-solis", client: "sunways-solar", type: "post", title: "Reliable Power With Solis Inverters", image: "/assets/portfolio/sunways-solis-inverters.jpg", ratio: 1, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-solis", client: "sunways-solar", type: "post", title: "Reliable Power With Solis Inverters", image: "/assets/portfolio/sunways-solis-inverters.jpg", ratio: 1, tint: ["#e1efff", "#fff3dc"] },
     { id: "sunways-auxsol", client: "sunways-solar", type: "post", title: "Auxsol Inverters", image: "/assets/portfolio/sunways-auxsol-inverters.jpg", ratio: 1, tint: ["#e1efff", "#fff3dc"] },
-    { id: "sunways-why-solar", client: "sunways-solar", type: "post", title: "Why Choose Solar Energy?", image: "/assets/portfolio/sunways-why-solar.jpg", ratio: 1, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-why-solar", client: "sunways-solar", type: "post", title: "Why Choose Solar Energy?", image: "/assets/portfolio/sunways-why-solar.jpg", ratio: 1, tint: ["#e1efff", "#fff3dc"] },
     { id: "sunways-know-before", client: "sunways-solar", type: "post", title: "Know Before You Go Solar", image: "/assets/portfolio/sunways-know-before-solar.jpg", ratio: 1, tint: ["#e1efff", "#fff3dc"] },
-    { id: "sunways-power-future", client: "sunways-solar", type: "post", title: "Power Your Future With Solar", image: "/assets/portfolio/sunways-power-your-future.jpg", ratio: 1, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-power-future", client: "sunways-solar", type: "post", title: "Power Your Future With Solar", image: "/assets/portfolio/sunways-power-your-future.jpg", ratio: 1, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-smarter-energy", client: "sunways-solar", type: "post", title: "Smarter Energy, Brighter Future", image: "/assets/portfolio/sunways-smarter-energy.jpg", ratio: 0.75, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-high-bills", client: "sunways-solar", type: "post", title: "High Bills? Switch to Solar", image: "/assets/portfolio/sunways-high-bills.jpg", ratio: 0.75, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-your-partner", client: "sunways-solar", type: "post", title: "Your Solar Partner", image: "/assets/portfolio/sunways-your-solar-partner.jpg", ratio: 0.75, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-find-us", client: "sunways-solar", type: "post", title: "Find Us in Satellite Town", image: "/assets/portfolio/sunways-find-us-signpost.jpg", ratio: 0.75, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-canadian", client: "sunways-solar", type: "post", title: "Canadian Solar 585W Panel", image: "/assets/portfolio/sunways-canadian-solar-585w.jpg", ratio: 0.8, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-longi", client: "sunways-solar", type: "post", title: "Longi X10 650W Panel", image: "/assets/portfolio/sunways-longi-x10-650w.jpg", ratio: 0.8, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-risen", client: "sunways-solar", type: "post", title: "Risen 740W Solar Panels", image: "/assets/portfolio/sunways-risen-740w.jpg", ratio: 0.751, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-premium-light", client: "sunways-solar", type: "post", title: "Premium Solar Panels", image: "/assets/portfolio/sunways-premium-panels-light.jpg", ratio: 0.75, featured: true, tint: ["#e1efff", "#fff3dc"] },
+    { id: "sunways-premium-dark", client: "sunways-solar", type: "post", title: "Premium Solar Panels (Dark)", image: "/assets/portfolio/sunways-premium-panels-dark.jpg", ratio: 0.75, tint: ["#e1efff", "#fff3dc"] },
 
     // Ledgers Line
     { id: "bookkeeping-myths", client: "ledgers-line", type: "post", title: "Bookkeeping Myths, Busted", image: "/assets/portfolio/bookkeeping-myths.jpg", ratio: 1, featured: true, tint: ["#e3e8f5", "#eef1fa"] },
@@ -177,7 +192,7 @@ export const portfolioData = {
   testimonials: [
     { quote: "Yes indeed, I am satisfied with your services." },
     { quote: "Faraj, thank you so much for such a lovely video and caption." },
-    { quote: "I'll catch up in a while, the concept is awesome, go ahead and post it." },
+    { quote: "The concept is awesome, go ahead and post it." },
     // PLACEHOLDER — swap this for another real quote whenever you have one on hand.
     { quote: "This is exactly what I had in mind, please go ahead and schedule it." },
   ],
